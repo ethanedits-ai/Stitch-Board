@@ -1,0 +1,6 @@
+{
+  "name": "StitchBoard — By: Ethan's Edits",
+  "description": "Mobile-first classic /diy/ imageboard for sewing, soft-goods, and upcycling build logs with IndexedDB photo storage and AI Tailor !!craft multimodal fabric analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

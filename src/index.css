@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --font-sans: 'Public Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #FFFFEE;
+    color: #2A150E;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .dark body {
+    background-color: #1D1F21;
+    color: #E0E2E6;
+  }
+}
+
+.font-mono-board {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Yotsuba classic top gradient strip */
+.yotsuba-header-bg {
+  background: linear-gradient(180deg, #FED6AF 0%, #FFFFEE 100%);
+}
+
+.dark .yotsuba-header-bg {
+  background: linear-gradient(180deg, #282A2E 0%, #1D1F21 100%);
+}
+
+/* Hide scrollbars cleanly on horizontal board nav on small screens */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
